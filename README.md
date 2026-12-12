@@ -59,6 +59,16 @@ A business performance analysis using a synthetic retail dataset.
 
 **Repository:** [https://github.com/rakelcey/plp-da-a3-duka-sales-and-agent-cleanup](https://github.com/rakelcey/plp-da-a3-duka-sales-and-agent-cleanup)
 
+**Pinned GitHub Repositories**
+
+Explore my selected data analysis projects:
+
+[Climate Variability and Agricultural Productivity in Africa](https://github.com/rakelcey/plp-capstone-c-nancy-kibunga)
+
+[PesaPap Growth Analytics](https://github.com/rakelcey/plp-da-a7-pesapap-growth-analytics)
+
+[Duka Sales and Agent Cleanup](https://github.com/rakelcey/plp-da-a3-duka-sales-and-agent-cleanup)
+
 ## Career Pack Documents
 
 | Document                                                                                                           | Description                                    |
@@ -72,7 +82,9 @@ A business performance analysis using a synthetic retail dataset.
 My LinkedIn profile provides additional information about my professional background, learning journey.
 
 **Profile:** [https://linkedin.com/in/nancykibunga](https://linkedin.com/in/nancykibunga)
+**LinkedIn Capstone Post**
 
+[View my Climate Variability and Agricultural Productivity in Africa capstone post](https://lnkd.in/p/dN_JeEpy)
 ## Learning and Development
 
 I continue to strengthen my data analysis skills through practical projects, technical practice and continuous learning.
