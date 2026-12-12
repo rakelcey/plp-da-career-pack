@@ -73,8 +73,9 @@ Explore my selected data analysis projects:
 
 | Document                                                                                                           | Description                                    |
 | ------------------------------------------------------------------------------------------------------------------ | ---------------------------------------------- |
-| [Curriculum Vitae](https://github.com/rakelcey/plp-da-career-pack/blob/main/cv/Nancy_Kibunga_CV.pdf)               | One-page, ATS-friendly CV                      |
-| [Interview Preparation](https://github.com/rakelcey/plp-da-career-pack/blob/main/interview_prep.md)                | Technical questions, answers and STAR examples |
+| [Curriculum Vitae]([https://github.com/rakelcey/plp-da-career-pack/blob/main/cv/Nancy_Kibunga_CV.pdf])
+| One-page, ATS-friendly CV                      |
+| [Interview Preparation](https://github.com/rakelcey/plp-da-career-pack/blob/main/interview_prep.md)               | Technical questions, answers and STAR examples |
 | [Mock Interview Reflection](https://github.com/rakelcey/plp-da-career-pack/blob/main/mock_interview_reflection.md) | Reflection on my 20-minute mock interview      |
 
 ## LinkedIn
